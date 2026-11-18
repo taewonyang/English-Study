@@ -35,3 +35,7 @@ ex) my go-to drink is an iced latte.
 
 take a sip : 한 모금 마시다.
 
+=======
+입어보다  : try on / put on
+ex) If I could invent something, 
+I would invent a program that helps users try on clothes using holograms.
