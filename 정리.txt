@@ -35,6 +35,15 @@ ex) my go-to drink is an iced latte.
 
 take a sip : 한 모금 마시다.
 
+
+There is no doubt that : ~라는 건 의심의 여지가 없다.
+ex) There's no doubt that practice makes a difference.
+ex) There's no doubt that hard work pays off in the end.  
+ * pay off : 노력이나 투자가 결실을 맺다.   /  in the end. : 결국, 마지막에는
+ex) There is no doubt as regards his ability to lead the team. 
+ * as regard : ~에 관하여 
+ex) Without a doubt, she is the best player on the team.
+
 =======
 입어보다  : try on / put on
 ex) If I could invent something, 
