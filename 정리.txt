@@ -34,6 +34,10 @@ go to drink 주로 마시는 커피
 ex) my go-to drink is an iced latte.
 
 take a sip : 한 모금 마시다.
+grab a (quick) bite 간단히 먹다.
+have a meal : 식사를 하다. (일반적인 식사)
+grab lunch 점심을 먹다.
+grab some food  (음식 종류 상관없이) 음식을 먹다.
 
 =======
 입어보다  : try on / put on
