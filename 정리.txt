@@ -95,3 +95,11 @@ ex) I had heart surgery : 심장 수술을 받았었어.
 수술을 하다.  =>  *perform surgery  /  *operate on someone,
 ex) The doctor performed surgery on him. 
 ex) The doctor is going to operate on me. 
+
+=======
+* get to + 동사원형 : ~할 기회를 얻다. / ~할 수 있게 되다.
+* get to + 장소 : ~에 도착하다.  
+=> home / there / here은 방향을 포함하고 있는 단어이기에 to를 쓰지 않는다.
+ex) get home , get there 이렇게 사용한다.
+
+get to the point : 본론으로 들어가다.   /  get to work : 일을 시작하다.
