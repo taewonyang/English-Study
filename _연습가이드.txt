@@ -1,6 +1,7 @@
 <practice 1>
 Q : What do you do after work?  평소에 뭐하냐   /와라유두/
 (what are you doing after work?  오늘은 뭐하냐)
+(what do you do?  직업이 뭐야?)
 
 I usually just go home.
 I sometimes hang out with a friend for a few hours. 
