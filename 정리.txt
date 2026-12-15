@@ -30,7 +30,7 @@ cut back on ~ 줄이다.
 I'm also trying to cut back on caffeine.
 so I'll go for decaf.
 
-go to drink 주로 마시는 커피
+go-to drink 주로 마시는
 ex) my go-to drink is an iced latte.
 
 take a sip : 한 모금 마시다.
@@ -69,7 +69,7 @@ ex) get out of the car! :차에서 내려!  <-> go out of the car  밖으로 나
 ex) get out of the trouble : 곤경에서 벗어나다.
 
 
-=========
+============
 
 * admit  
 1. (사실이나 잘못을) 인정하다.   - 인정하기 싫거나 불편한 사실까지도 인정한다는 뉘앙스
@@ -96,10 +96,21 @@ ex) I had heart surgery : 심장 수술을 받았었어.
 ex) The doctor performed surgery on him. 
 ex) The doctor is going to operate on me. 
 
-=======
+==============
 * get to + 동사원형 : ~할 기회를 얻다. / ~할 수 있게 되다.
 * get to + 장소 : ~에 도착하다.  
 => home / there / here은 방향을 포함하고 있는 단어이기에 to를 쓰지 않는다.
 ex) get home , get there 이렇게 사용한다.
 
 get to the point : 본론으로 들어가다.   /  get to work : 일을 시작하다.
+
+
+==============
+be ing : 1)현재진행형   2)이미 정해진 일정이나 약속을 이야기할때.(구체적 미래 일정)
+be going to 동원 : 미래의 계획
+
+ex) he will get married  (결혼할 계획이나 의도가 있다. 구체적으로 정해지진 않았다.)
+ex) he is going to get married (일정이 확실하진 않지만 확실하게 결혼할 예정이야.  -> 계획에 초점)
+ex) he is getting married  (결혼날짜도 잡았고, 결혼식 준비도 하고있어 -> 더욱 구체적, 일정에 초점)
+
+ex) we are having lunch together today.
