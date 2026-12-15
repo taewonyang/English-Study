@@ -90,6 +90,8 @@ get a job.  직장을 구하다.  /게러/
 I get + [사람] + [대상] -> [사람]에게 [대상]을 주다.
 ex) 나 너한테 줄 무너가가 있어.   I got you something.   
 ex) 나 너에게 줄 커피 사왔어.   Here, I got you coffee.
+ex) 내 친구에게 무엇을 사줘야 할까?  What should I get my friend?
+(I should get my friend something)
 
 get some sleep : 잠 좀 자.
 get some rest :  휴식 좀 취해.
