@@ -40,9 +40,14 @@ ex) The student requested extra time.
 
 
 [tell]
-
 1. tell +사람 +내용
-ex) tell me why
+ex) Tell me why
+ex) I told him that I was tired.
+
+tell + 사람 + about 주제
+ex) I'd like to tell you about something  
+-> 어떤 주제나 이야기를 꺼내고 싶을때 사용.
+
 
 2. tell + 사람 + to부정사  : ~에게 무엇을 하라고 말하다 / 지시히다.
 ex) I told him to wait.
