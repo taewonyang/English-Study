@@ -6,6 +6,17 @@ beyond a certain point
 : 어느 정도를 넘어서면
 ex) Beyond a certain point, studying more isn't helpful.
 
+[The 비교급+주어+동사,  the 비교급+주어+동사]
+:  ~ 할수록 ~하다. (비례하여 더 ~하게 변화한다.)
+ex) The more money you have, the happier you are.
+ex) The older you get,  the wiser you become.
+ex) The more you practice, the better you get.
+
+
+영작) Do you think the more money you have, the happier you are?
+I would say that's true to some extent.
+But beyond a certain point, money has no meaning. (money doesn't mean much)
+
 =======
 relate to  : ~을 공감하다.
 ex) I went through the same thing, So I relate to how you feel.
@@ -15,12 +26,12 @@ ex) I went through the same thing, So I relate to how you feel.
 your feeling // your mind (X)  => 한국식 사고
 how you feel. (O)
 
-====
+=======
 she's gone. // she passed away.  //  I lost my mother about three years ago.
 It's been a long time since I last saw her.
 it's been a long time since I wnet there.
 
-===
+=======
 place order  
 
 go for  ~ 택하다. 
@@ -38,6 +49,7 @@ grab a (quick) bite 간단히 먹다.
 have a meal : 식사를 하다. (일반적인 식사)
 grab lunch 점심을 먹다.
 grab some food  (음식 종류 상관없이) 음식을 먹다.
+
 
 =======
 입어보다  : try on / put on
